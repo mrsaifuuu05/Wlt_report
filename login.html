@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ShopNow</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .form-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+        .logo {
+            text-align: center;
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 1.5rem;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #333;
+        }
+        .form-group { margin-bottom: 1.5rem; }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #555;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        input:focus {
+            outline: none;
+            border-color: #ff6b35;
+        }
+        .btn {
+            width: 100%;
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            margin-top: 0.5rem;
+        }
+        .btn:hover { background: #e55a2b; }
+        .extra-links {
+            margin-top: 1rem;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        .extra-links a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        .extra-links a:hover { text-decoration: underline; }
+        @media (max-width: 480px) {
+            .form-container { margin: 1rem; padding: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <div class="logo">🛒 ShopNow</div>
+        <h2>Login</h2>
+        <form>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+        </form>
+        
+        <div class="extra-links">
+    <p>New user? <a href="register.html">Create account</a></p>
+    <p><a href="index.html">Back to Home</a></p>
+</div>
+
+        <div class="extra-links">
+            <p><a href="#">Forgot password?</a></p>
+            <p>New user? <a href="register.html">Create an account</a></p>
+            <p><a href="index.html">Back to Home</a></p>
+        </div>
+    </div>
+    <a href="register.html">Register</a>
+<a href="login.html">Login</a>
+<a href="products.html">Products</a>  <!-- if you have this file -->
+
+<a href="index.html">Back to Home</a>
+<a href="register.html">Create account</a>  <!-- from login -->
+<a href="login.html">Login here</a>        <!-- from register -->
+
+</body>
+</html>
